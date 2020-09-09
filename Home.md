@@ -1,3 +1,7 @@
+This OpenRefine code is intended to be used with Wikidata items, based on the example of the Women in Red project below. It should work with any set of Wikidata items, however, as long as it is formatted according to the steps below.
+
+https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Women_in_Red/Missing_articles_by_occupation/University_teachers
+
 1.) Highlight the entire set of WikiData items
 
  2.) Copy it
